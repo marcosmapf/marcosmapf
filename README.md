@@ -1,30 +1,18 @@
-<!--
-**marcosmapf/marcosmapf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
   <img alt="Software Engineer & Front-end Architect" src="./assets/header-light.svg" width="100%" />
 </picture>
 
+<br />
+<br />
+
 <p align="left">
   <a href="https://linkedin.com/in/marcosmapf">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.youtube.com/watch?v=nwA8OmR2jS4">
-    <img src="https://img.shields.io/badge/Talk:_Do_monolito_ao_microfront-111111?style=flat-square&logo=youtube&logoColor=white" alt="YouTube Talk" />
+    <img src="https://img.shields.io/badge/Talk:_Do_monolito_ao_microfront-111111?style=flat-square&logo=youtube&logoColor=white" alt="YouTube talk about the challenges of migrating a monolithic front-end system to a microfrontend architecture" />
   </a>
 </p>
 
