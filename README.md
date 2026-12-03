@@ -61,6 +61,12 @@ I approach engineering as an end-to-end discipline where code, product strategy,
       Technical interviewing, structuring onboarding programs for new engineers, and mentoring developers and hackathon teams.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI-Assisted Engineering & Agents</strong><br />
+      Human-in-the-loop workflows with AI tools for architecture analysis, testing, and documentation. Experience orchestrating sub-agents for migrations, building custom agent <em>skills</em>/<em>hooks</em>, and integrating MCPs (Figma, Jira, Confluence, Design Systems).
+    </td>
+  </tr>
 </table>
 
 ---
@@ -96,4 +102,4 @@ I approach engineering as an end-to-end discipline where code, product strategy,
 
 ### Core Focus Areas
 
-`Software Engineering` · `Front-end Architecture` · `Web Development` · `User Experience (UX)` · `Accessibility (a11y)` · `Internationalization (i18n)` · `Web Performance` · `Product Management` · `Development Processes` · `Knowledge Management` · `Data Analytics`
+`Software Engineering` · `Front-end Architecture` · `Web Development` · `User Experience (UX)` · `Accessibility (a11y)` · `Internationalization (i18n)` · `Web Performance` · `Product Management` · `Development Processes` · `Knowledge Management` · `Data Analytics`, `AI-Assisted Engineering` · `Agent Orchestration` · `Model Context Protocol (MCP)`
